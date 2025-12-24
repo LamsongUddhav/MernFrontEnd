@@ -1,0 +1,42 @@
+.app {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.view-switcher {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 2px solid #7c3aed;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.view-switcher button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.view-switcher button.active {
+  background: #7c3aed;
+  color: white;
+}
+
+.view-switcher button:hover {
+  background: #d1d5db;
+}
+
+.view-switcher button.active:hover {
+  background: #6b21a8;
+}
